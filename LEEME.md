@@ -1,6 +1,6 @@
 # teoria-tspm · redirección
 
-La plataforma de teoría musical TSPM se separó en seis sitios, uno por asignatura:
+La plataforma de teoría musical MPSD se separó en seis sitios, uno por asignatura:
 
 - Fundamentos musicales: <https://hectorfabiotorresc.github.io/fundamentos-musicales/> (antes `teoria-tspm/fundamentos/`)
 - Entrenamiento auditivo y musical básico: <https://hectorfabiotorresc.github.io/auditivo-basico/> (antes `teoria-tspm/auditivo-basico/`)
